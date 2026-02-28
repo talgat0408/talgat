@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Logic Platform</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<div class="logo">LOGIC PRO</div>
+<div class="lang">
+<button onclick="setLang('ky')">KY</button>
+<button onclick="setLang('ru')">RU</button>
+<button onclick="setLang('en')">EN</button>
+</div>
+</header>
+
+<section class="hero">
+<h1 id="title">Студенттер үчүн логикалык платформа</h1>
+<p id="desc">
+Бул сайт студенттердин логикалык жана аналитикалык ой жүгүртүүсүн өнүктүрүү үчүн түзүлгөн. 
+</p>
+<button onclick="startGame()">Оюнду баштоо</button>
+</section>
+
+<section class="levels">
+<h2>Деңгээлдер</h2>
+<div class="level-buttons">
+<button onclick="setLevel('easy')">Easy</button>
+<button onclick="setLevel('medium')">Medium</button>
+<button onclick="setLevel('hard')">Hard</button>
+</div>
+</section>
+
+<section class="game">
+<div id="timer">60</div>
+<div id="question">Суроо ушул жерде чыгат</div>
+<input type="number" id="answer">
+<button onclick="checkAnswer()">Текшерүү</button>
+<div id="result"></div>
+</section>
+
+<section class="score">
+<h2>Жыйынтык</h2>
+<div id="percent">0%</div>
+</section>
+
+<section class="leaderboard">
+<h2>Лидерборд</h2>
+<ul id="leaders"></ul>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

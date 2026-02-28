@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LogicPro Game</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="navbar">
+<div class="logo">LogicPro</div>
+<div class="nav-links">
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="game.html">Game</a>
+
+<select id="lang">
+<option value="ky">KY</option>
+<option value="ru">RU</option>
+<option value="en">EN</option>
+</select>
+</div>
+</nav>
+
+<div class="game-box">
+
+<h2 id="gameTitle">Деңгээл тандаңыз</h2>
+
+<div class="level-buttons">
+<button class="easy" onclick="startGame('easy')">Easy</button>
+<button class="medium" onclick="startGame('medium')">Medium</button>
+<button class="hard" onclick="startGame('hard')">Hard</button>
+</div>
+
+<div class="quiz" style="display:none;">
+<p id="question"></p>
+<div class="timer">⏳ <span id="time">15</span></div>
+<input type="text" id="answer">
+<br>
+<button onclick="submitAnswer()">OK</button>
+<p>Score: <span id="score">0</span></p>
+</div>
+
+<div id="result" style="display:none;">
+<h3 id="final"></h3>
+<button onclick="location.reload()">Restart</button>
+</div>
+
+<div class="leaderboard">
+<h3>Leaderboard</h3>
+<ul id="leaders"></ul>
+</div>
+
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

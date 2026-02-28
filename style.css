@@ -1,0 +1,92 @@
+body{
+margin:0;
+font-family:Arial, sans-serif;
+background:linear-gradient(135deg,#1e3c72,#2a5298);
+color:white;
+text-align:center;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 20px;
+background:rgba(0,0,0,0.3);
+flex-wrap:wrap;
+}
+
+.logo{
+font-size:24px;
+font-weight:bold;
+color:#00c6ff;
+margin-bottom:5px;
+}
+
+.lang button{
+margin:5px 3px;
+padding:8px 15px;
+border:none;
+border-radius:10px;
+cursor:pointer;
+background:#ff9800;
+color:white;
+font-weight:bold;
+}
+
+section{
+max-width:700px;
+margin:25px auto;
+background:rgba(255,255,255,0.1);
+padding:20px;
+border-radius:20px;
+}
+
+button{
+padding:12px 25px;
+margin:5px;
+border:none;
+border-radius:15px;
+cursor:pointer;
+font-size:16px;
+}
+
+input{
+padding:10px;
+border-radius:10px;
+border:none;
+width:200px;
+font-size:16px;
+text-align:center;
+}
+
+#timer{
+font-size:26px;
+margin-bottom:15px;
+font-weight:bold;
+}
+
+.hero, .levels, .game, .score, .leaderboard{
+text-align:center;
+}
+
+@media(max-width:600px){
+section{
+margin:15px;
+padding:15px;
+}
+input{
+width:100%;
+margin-bottom:10px;
+font-size:18px;
+}
+button{
+width:100%;
+margin:8px 0;
+}
+.lang{
+width:100%;
+display:flex;
+justify-content:center;
+margin-top:10px;
+}
+}
